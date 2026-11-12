@@ -35,368 +35,293 @@
 
     <!-- Double tap to sleep on status bar or lockscreen -->
     <string name="status_bar_double_tap_to_sleep_title">Tap to sleep</string>
-    <string name="status_bar_double_tap_to_sleep_summary">Double-tap on the status bar or lockscreen to turn off the display</string>
+    <string name="status_bar_double_tap_to_sleep_summary">Double tap on status bar or lockscreen to turn off screen</string>
+    <string name="lockscreen_double_tap_to_sleep_title">Tap to sleep</string>
+    <string name="lockscreen_double_tap_to_sleep_summary">Double tap on lockscreen to turn off screen</string>
 
-    <!-- Hotspot extras -->
-    <string name="tethering_allow_vpn_upstreams_title">Use VPN for connected devices</string>
-    <string name="tethering_allow_vpn_upstreams_summary">When this device is using a VPN, all devices connected to the hotspot will use the same VPN</string>
+    <!-- App lock -->
+    <string name="app_lock_title">App lock</string>
+    <string name="app_lock_summary">Lock apps with biometrics or PIN</string>
+    <string name="app_lock_preference_title">App lock</string>
+    <string name="app_lock_preference_summary">Select apps to lock</string>
+    <string name="app_lock_auth_failed">Authentication failed</string>
+    <string name="app_lock_auth_failed_summary">Try again or use your PIN</string>
+    <string name="app_lock_no_apps">No apps selected</string>
+    <string name="app_lock_select_apps">Select apps to lock</string>
 
-    <!-- PIN scramble -->
-    <string name="unlock_scramble_pin_layout_title">Scramble layout</string>
-    <string name="unlock_scramble_pin_layout_summary">Scramble PIN layout when unlocking device</string>
+    <!-- Boot animation -->
+    <string name="boot_animation_title">Boot animation</string>
+    <string name="boot_animation_summary">Custom boot animation</string>
+    <string name="boot_animation_file_picker">Select boot animation file</string>
+    <string name="boot_animation_file_picker_summary">Select a zip file containing the boot animation</string>
+    <string name="boot_animation_invalid_file">Invalid boot animation file</string>
+    <string name="boot_animation_apply">Apply boot animation</string>
+    <string name="boot_animation_applied">Boot animation applied</string>
+    <string name="boot_animation_reset">Reset to default</string>
+    <string name="boot_animation_reset_summary">Reset boot animation to default</string>
 
-    <!-- Black theme for dark mode -->
-    <string name="berry_black_theme_title">Pure black</string>
-    <string name="berry_black_theme_purpose" translatable="false">Whether the pure dark theme is enabled</string>
-    <string name="berry_black_theme_summary">Pure black background for dark theme</string>
+    <!-- Battery info -->
+    <string name="battery_info_title">Battery info</string>
+    <string name="battery_health">Battery health</string>
+    <string name="battery_health_summary">Current battery health percentage</string>
+    <string name="battery_cycle_count">Cycle count</string>
+    <string name="battery_cycle_count_summary">Number of charge cycles</string>
 
-    <!-- Location settings screen, setting check box label if Assisted GPS should be enabled -->
-    <string name="assisted_gps">Use assisted GPS</string>
-    <!-- Location settings screen, setting summary for Assisted GPS switch -->
-    <string name="assisted_gps_summary">Download satellite assistance data from the internet which can greatly improve the GPS startup performance. For emergency calls, assisted GPS is always allowed.</string>
-
-    <!-- Battery Info: Technology -->
-    <string name="battery_technology">Technology</string>
-    <string name="battery_technology_not_available" translatable="false">@string/battery_cycle_count_not_available</string>
-
-    <!-- Battery Info: Health -->
-    <string name="battery_health">Health</string>
-    <string name="battery_health_good">Good</string>
-    <string name="battery_health_overheat">Overheat</string>
-    <string name="battery_health_dead">Dead</string>
-    <string name="battery_health_over_voltage">Over voltage</string>
-    <string name="battery_health_unspecified_failure">Unspecified failure</string>
-    <string name="battery_health_cold">Cold</string>
-    <string name="battery_health_unknown">Unknown</string>
-
-    <!-- Battery Info: Temperature -->
-    <string name="battery_temperature">Temperature</string>
-    <string name="battery_temperature_not_available" translatable="false">@string/battery_cycle_count_not_available</string>
-
-    <!-- Battery Info: Voltage -->
-    <string name="battery_voltage">Voltage</string>
-    <string name="battery_voltage_not_available" translatable="false">@string/battery_cycle_count_not_available</string>
-
-    <!-- Battery Info: Charge Counter -->
-    <string name="battery_charge_counter_summary">%1$d mAh</string>
-
-    <!-- Battery Info: Design Capacity -->
-    <string name="battery_design_capacity">Design capacity</string>
-    <string name="battery_design_capacity_summary">%1$d mAh</string>
-    <string name="battery_design_capacity_not_available" translatable="false">@string/battery_cycle_count_not_available</string>
-
-    <!-- Battery Info: Maximum Capacity -->
-    <string name="battery_maximum_capacity">Maximum capacity</string>
-    <string name="battery_maximum_capacity_summary">%1$d mAh (%2$d%%)</string>
-    <string name="battery_maximum_capacity_not_available" translatable="false">@string/battery_cycle_count_not_available</string>
-
-    <!-- Warning message for the sd card setup -->
-    <string name="storage_warning_internal">Warning: This option may not work properly or lead to data loss and is therefore not recommended!</string>
-
-    <!-- Copy to clipboard -->
-    <string name="copied_to_clipboard">Copied to clipboard</string>
-    <string name="longpress_to_clipboard">Long-press to copy</string>
-
-    <!-- Radio Info -->
-    <string name="radio_info_title">Radio info</string>
-
-    <!-- Heads-up -->
-    <string name="heads_up_notifications_enabled_title">Heads-up</string>
-    <string name="heads_up_notifications_enabled_summary">Display priority notifications in a small floating window</string>
-
-    <!-- LiveDisplay -->
-    <string name="live_display_summary">Optimize your screen based on time of day and ambient conditions to improve readability and reduce eyestrain</string>
-    <string name="live_display_mode">Display mode</string>
-    <string name="live_display_color_temperature_title">Color temperature</string>
-    <string name="live_display_color_temperature_summary">Day: <xliff:g id="day_temperature">%1$d</xliff:g>K  Night: <xliff:g id="night_temperature">%2$d</xliff:g>K</string>
-    <string name="live_display_color_temperature_label"><xliff:g id="degrees">%1$d</xliff:g>K</string>
-    <string name="live_display_day">Day</string>
-    <string name="live_display_night">Night</string>
-    <string name="live_display_outdoor_mode_title">Automatic outdoor mode</string>
-    <string name="live_display_outdoor_mode_summary">Increase brightness and saturation automatically under bright sunlight</string>
-    <string name="live_display_anti_flicker_title">Anti flicker</string>
-    <string name="live_display_anti_flicker_summary">Prevent extensive flickering and reduce eye strain in low light conditions. It might degrade color accuracy and affect the way some items are displayed.</string>
-    <string name="live_display_low_power_title">Reduce power consumption</string>
-    <string name="live_display_low_power_summary">Adjust display for lowest power consumption without degradation</string>
-    <string name="live_display_enhance_color_title">Enhance colors</string>
-    <string name="live_display_enhance_color_summary">Improve color vibrance of flesh tones, scenery, and other images</string>
-    <string name="live_display_color_profile_title">Color profile</string>
-    <string name="live_display_color_profile_standard_title">Standard</string>
-    <string name="live_display_color_profile_standard_summary">Accurate colors and bright whites</string>
-    <string name="live_display_color_profile_natural_title">Natural</string>
-    <string name="live_display_color_profile_natural_summary">Realistic colors and flesh tones</string>
-    <string name="live_display_color_profile_dynamic_title">Dynamic</string>
-    <string name="live_display_color_profile_dynamic_summary">Enhanced colors and bright whites</string>
-    <string name="live_display_color_profile_cinema_title">Cinema</string>
-    <string name="live_display_color_profile_cinema_summary">Perfect color reproduction for video</string>
-    <string name="live_display_color_profile_astronomy_title">Astronomy</string>
-    <string name="live_display_color_profile_astronomy_summary">Deep red for preserving night vision</string>
-    <string name="live_display_color_profile_photography_title">Photography</string>
-    <string name="live_display_color_profile_photography_summary">Perfect color reproduction for photos</string>
-    <string name="live_display_color_profile_basic_title">Basic</string>
-    <string name="live_display_color_profile_basic_summary">Use the display uncalibrated</string>
-    <string name="live_display_color_profile_adaptive_title">Adaptive</string>
-    <string name="live_display_color_profile_adaptive_summary">Colors adapt to ambient conditions</string>
-    <string name="live_display_color_profile_reading_title">Reading</string>
-    <string name="live_display_color_profile_reading_summary">Warmer colors for less eye strain</string>
-    <string name="live_display_color_profile_srgb_title">sRGB</string>
-    <string name="live_display_color_profile_srgb_summary">Colors accurate to the sRGB color space</string>
-    <string name="live_display_color_profile_dci_p3_title">DCI-P3</string>
-    <string name="live_display_color_profile_dci_p3_summary">Colors accurate to the DCI-P3 color space</string>
-    <string name="live_display_reading_mode_title">Reading mode</string>
-    <string name="live_display_reading_mode_summary">Grayscale mode for long-term reading</string>
-    <string name="color_calibration_title">Color calibration</string>
-    <string name="color_calibration_summary">Calibrate on-screen colors</string>
-    <string name="color_red_title">Red</string>
-    <string name="color_green_title">Green</string>
-    <string name="color_blue_title">Blue</string>
-
-    <!-- LiveDisplay : Picture Adjustment -->
-    <string name="picture_adjustment_title">Picture adjustment</string>
-    <string name="picture_adjustment_summary">Adjust hue, saturation, intensity, and contrast</string>
-    <string name="adj_hue_title">Hue</string>
-    <string name="adj_saturation_title">Saturation</string>
-    <string name="adj_intensity_title">Intensity</string>
-    <string name="adj_contrast_title">Contrast</string>
-
-    <!-- High touch sensitivity -->
-    <string name="high_touch_sensitivity_title">High touch sensitivity</string>
-    <string name="high_touch_sensitivity_summary">Increase touchscreen sensitivity so it can be used while wearing gloves</string>
-
-    <!-- Touchscreen hovering -->
-    <string name="touchscreen_hovering_title">Touchscreen hovering</string>
-    <string name="touchscreen_hovering_summary">Allows you to hover the screen like a mouse in web browsers, remote desktops, etc</string>
-
-    <!-- High touch polling rate -->
-    <string name="high_touch_polling_rate_title">High touch polling rate</string>
-    <string name="high_touch_polling_rate_summary">Increase touchscreen polling rate</string>
-
-    <!-- Charging control settings -->
+    <!-- Charging control -->
     <string name="charging_control_title">Charging control</string>
-    <string name="charging_control_summary">Customize charging schedule and limits for battery</string>
-    <string name="charging_control_enable_title">Enable charging control</string>
-    <string name="charging_control_mode_title">Charging mode</string>
-    <string name="charging_control_mode_auto_title">Automatic schedule</string>
-    <string name="charging_control_mode_auto_summary">Automatically determine when to start charging based on alarms set</string>
-    <string name="charging_control_mode_custom_title">Custom schedule</string>
-    <string name="charging_control_mode_custom_summary">Set a target time to full charge</string>
-    <string name="charging_control_mode_limit_title">Limit charging</string>
-    <string name="charging_control_mode_limit_summary">Limit charging to a certain percentage</string>
-    <string name="charging_control_start_time_title">Start time</string>
-    <string name="charging_control_start_time_summary">Charging control activates when you start charging after %s</string>
-    <string name="charging_control_target_time_title">Target time to full charge</string>
-    <string name="charging_control_target_time_summary">Battery will be fully charged by %s</string>
-    <string name="charging_control_limit_title">Limit</string>
-    <string name="charging_control_limit_summary">Current limit: %d%%</string>
-    <string name="reset">Reset</string>
+    <string name="charging_control_summary">Control charging behavior</string>
+    <string name="charging_control_enable">Enable charging control</string>
+    <string name="charging_control_enable_summary">Stop charging at a specific percentage</string>
+    <string name="charging_control_limit">Charging limit</string>
+    <string name="charging_control_limit_summary">Stop charging when battery reaches this percentage</string>
+    <string name="charging_control_start">Start charging at</string>
+    <string name="charging_control_start_summary">Start charging when battery drops below this percentage</string>
 
-    <!-- Message shown in fingerprint enrollment dialog to locate the sensor -->
-    <string name="fingerprint_enroll_find_sensor_message_front" product="tablet">Locate the fingerprint sensor on the front of your tablet.</string>
-    <string name="fingerprint_enroll_find_sensor_message_front" product="device">Locate the fingerprint sensor on the front of your device.</string>
-    <string name="fingerprint_enroll_find_sensor_message_front" product="default">Locate the fingerprint sensor on the front of your phone.</string>
-    <string name="fingerprint_enroll_find_sensor_message_rear" product="tablet">Locate the fingerprint sensor on the back of your tablet.</string>
-    <string name="fingerprint_enroll_find_sensor_message_rear" product="device">Locate the fingerprint sensor on the back of your device.</string>
-    <string name="fingerprint_enroll_find_sensor_message_rear" product="default">Locate the fingerprint sensor on the back of your phone.</string>
-    <string name="fingerprint_enroll_find_sensor_message_side" product="tablet">Locate the fingerprint sensor on the side of your tablet.</string>
-    <string name="fingerprint_enroll_find_sensor_message_side" product="device">Locate the fingerprint sensor on the side of your device.</string>
-    <string name="fingerprint_enroll_find_sensor_message_side" product="default">Locate the fingerprint sensor on the side of your phone.</string>
+    <!-- Device info -->
+    <string name="device_info_title">Device info</string>
+    <string name="device_info_summary">View device information</string>
 
-    <!-- Message shown when user touches the icon on the screen, instead of the real fingerprint sensor -->
-    <string name="fingerprint_enroll_touch_dialog_message_front" product="tablet">Touch the sensor on the front of your tablet.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front" product="device">Touch the sensor on the front of your device.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front" product="default">Touch the sensor on the front of your phone.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear" product="tablet">Touch the sensor on the back of your tablet.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear" product="device">Touch the sensor on the back of your device.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear" product="default">Touch the sensor on the back of your phone.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side" product="tablet">Touch the sensor on the side of your tablet.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side" product="device">Touch the sensor on the side of your device.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side" product="default">Touch the sensor on the side of your phone.</string>
+    <!-- Device name -->
+    <string name="device_name_title">Device name</string>
+    <string name="device_name_summary">Set a custom device name</string>
+    <string name="device_name_dialog_title">Change device name</string>
+    <string name="device_name_dialog_message">Enter a new name for your device</string>
+    <string name="device_name_dialog_hint">Device name</string>
 
-    <!-- Lock screen pattern size -->
-    <string name="lock_pattern_size_3" translatable="false">3 \u00d7 3</string>
-    <string name="lock_pattern_size_4" translatable="false">4 \u00d7 4</string>
-    <string name="lock_pattern_size_5" translatable="false">5 \u00d7 5</string>
-    <string name="lock_pattern_size_6" translatable="false">6 \u00d7 6</string>
-    <string name="lock_settings_picker_pattern_size_message">Choose a pattern size</string>
+    <!-- Doze -->
+    <string name="doze_title">Doze</string>
+    <string name="doze_summary">Ambient display and doze settings</string>
+    <string name="doze_always_on_title">Always on display</string>
+    <string name="doze_always_on_summary">Show time and notifications when screen is off</string>
+    <string name="doze_pulse_title">Pulse notification light</string>
+    <string name="doze_pulse_summary">Pulse the notification light for new notifications</string>
 
-    <!-- Whether a visible red line will be drawn after the user has drawn the unlock pattern incorrectly -->
-    <string name="lockpattern_settings_enable_error_path_title">Show pattern error</string>
-    <!-- Whether the dots will be drawn when using the lockscreen pattern -->
-    <string name="lockpattern_settings_enable_dots_title">Show pattern dots</string>
+    <!-- DT2W -->
+    <string name="dt2w_title">Double tap to wake</string>
+    <string name="dt2w_summary">Wake screen by double tapping</string>
+    <string name="dt2w_enable">Enable double tap to wake</string>
+    <string name="dt2w_enable_summary">Wake the screen by double tapping on it</string>
 
-    <!-- Display : Rotation -->
-    <string name="display_rotation_title">Rotation settings</string>
-    <string name="display_rotation_enabled">Auto-rotation is enabled</string>
-    <string name="display_rotation_disabled">Auto-rotation is disabled</string>
-    <string name="display_rotation_unit">degrees</string>
-    <string name="display_rotation_category_title">Rotation modes</string>
-    <string name="display_rotation_0_title">0 degrees</string>
-    <string name="display_rotation_90_title">90 degrees</string>
-    <string name="display_rotation_180_title">180 degrees</string>
-    <string name="display_rotation_270_title">270 degrees</string>
+    <!-- Face unlock -->
+    <string name="face_unlock_title">Face unlock</string>
+    <string name="face_unlock_summary">Unlock with face recognition</string>
 
-    <!-- One shot automatic brightness -->
-    <string name="auto_brightness_one_shot_title">One shot auto-brightness</string>
-    <string name="auto_brightness_one_shot_summary">Brightness adjustment will only occur at the moment the screen is turned on</string>
+    <!-- Fingerprint -->
+    <string name="fingerprint_title">Fingerprint</string>
+    <string name="fingerprint_summary">Manage fingerprint settings</string>
+    <string name="fingerprint_vibration_title">Fingerprint vibration</string>
+    <string name="fingerprint_vibration_summary">Vibrate on successful fingerprint unlock</string>
 
-    <!-- Smart 5G -->
-    <string name="smart_5g_title">Smart 5G</string>
-    <string name="smart_5g_summary">Automatically switch between 5G and 4G to reduce battery consumption</string>
+    <!-- Gaming mode -->
+    <string name="gaming_mode_title">Gaming mode</string>
+    <string name="gaming_mode_summary">Optimize performance for gaming</string>
+    <string name="gaming_mode_enable">Enable gaming mode</string>
+    <string name="gaming_mode_enable_summary">Automatically enable performance mode when gaming</string>
 
-    <!-- Power menu on secure lockscreen -->
-    <string name="lockscreen_enable_power_menu_title">Power menu</string>
-    <string name="lockscreen_enable_power_menu_summary">Allow accessing power menu on secure lockscreen</string>
+    <!-- Heads up notifications -->
+    <string name="heads_up_title">Heads up notifications</string>
+    <string name="heads_up_summary">Show notifications as popups</string>
+    <string name="heads_up_enable">Enable heads up notifications</string>
+    <string name="heads_up_enable_summary">Show incoming notifications as popups</string>
 
-    <!-- Torch Power button gestures -->
-    <string name="power_button_torch_title">Quick torch</string>
-    <string name="power_button_torch_summary">When the screen is off, long-pressing power button will enable torch</string>
+    <!-- Kernel version -->
+    <string name="kernel_version_title">Kernel version</string>
+    <string name="kernel_version_summary">Display kernel version</string>
 
-    <!-- Volume button music control -->
-    <string name="volume_button_music_control_title">Playback control</string>
-    <string name="volume_button_music_control_summary">When the screen is off, long-pressing volume keys will skip music tracks</string>
+    <!-- Live display -->
+    <string name="live_display_title">Live display</string>
+    <string name="live_display_summary">Color and display calibration</string>
 
-    <!-- Cycle through ringer modes gesture -->
-    <string name="prevent_ringing_option_cycle">Cycle through modes</string>
-    <string name="prevent_ringing_option_cycle_summary">On (cycle through modes)</string>
+    <!-- Lockscreen -->
+    <string name="lockscreen_title">Lockscreen</string>
+    <string name="lockscreen_summary">Lockscreen customization</string>
+    <string name="lockscreen_clock_style_title">Clock style</string>
+    <string name="lockscreen_clock_style_summary">Select lockscreen clock style</string>
+    <string name="lockscreen_shortcuts_title">Shortcuts</string>
+    <string name="lockscreen_shortcuts_summary">Configure lockscreen shortcuts</string>
 
-    <!-- Wake on plug -->
-    <string name="wake_when_plugged_or_unplugged_title">Wake on plug</string>
-    <string name="wake_when_plugged_or_unplugged_summary">Turn the screen on when connecting or disconnecting a power source</string>
+    <!-- Navbar -->
+    <string name="navbar_title">Navigation bar</string>
+    <string name="navbar_summary">Navigation bar settings</string>
+    <string name="navbar_layout_title">Layout</string>
+    <string name="navbar_layout_summary">Change navigation bar layout</string>
+    <string name="navbar_height_title">Height</string>
+    <string name="navbar_height_summary">Adjust navigation bar height</string>
 
-    <!-- Ignore window secure -->
-    <string name="ignore_window_secure_title">Ignore window secure flags</string>
-    <string name="ignore_window_secure_summary">Remove screenshot and screenrecord limits for all apps. This can be convenient in some cases but may lead to privacy leaks.</string>
+    <!-- Night light -->
+    <string name="night_light_title">Night light</string>
+    <string name="night_light_summary">Reduce blue light at night</string>
+    <string name="night_light_schedule_title">Schedule</string>
+    <string name="night_light_schedule_summary">Set night light schedule</string>
+    <string name="night_light_intensity_title">Intensity</string>
+    <string name="night_light_intensity_summary">Adjust night light intensity</string>
 
-    <!-- Incall vibrate options -->
-    <string name="incall_vibration_category">In-call vibration options</string>
-    <string name="incall_vibrate_connect_title">Vibrate on connect</string>
-    <string name="incall_vibrate_call_wait_title">Vibrate on call waiting</string>
-    <string name="incall_vibrate_disconnect_title">Vibrate on disconnect</string>
+    <!-- Notch -->
+    <string name="notch_title">Display cutout</string>
+    <string name="notch_summary">Manage display cutout settings</string>
+    <string name="notch_hide_title">Hide cutout</string>
+    <string name="notch_hide_summary">Hide the display cutout with a black bar</string>
 
-    <!-- Ambient wake toggles -->
-    <string name="doze_gesture_ambient_title">Show Ambient</string>
-    <string name="doze_gesture_ambient_summary">Show Ambient Display instead of fully waking the screen up</string>
-    <string name="gesture_wake_ambient">Show Ambient</string>
-    <string name="gesture_wake">Fully wake</string>
+    <!-- Pocket mode -->
+    <string name="pocket_mode_title">Pocket mode</string>
+    <string name="pocket_mode_summary">Prevent accidental touches in pocket</string>
+    <string name="pocket_mode_enable">Enable pocket mode</string>
+    <string name="pocket_mode_enable_summary">Disable screen touches when device is in pocket</string>
 
-    <!-- Doze enablement -->
-    <string name="doze_enabled_title">Ambient display</string>
-    <string name="doze_enabled_summary">Whether to enable the doze package functionality</string>
+    <!-- Power menu -->
+    <string name="power_menu_title">Power menu</string>
+    <string name="power_menu_summary">Customize power menu</string>
+    <string name="power_menu_advanced_reboot_title">Advanced reboot</string>
+    <string name="power_menu_advanced_reboot_summary">Show advanced reboot options</string>
+    <string name="power_menu_screenshot_title">Screenshot</string>
+    <string name="power_menu_screenshot_summary">Show screenshot in power menu</string>
+    <string name="power_menu_screenrecord_title">Screen record</string>
+    <string name="power_menu_screenrecord_summary">Show screen record in power menu</string>
+    <string name="power_menu_lockdown_title">Lockdown</string>
+    <string name="power_menu_lockdown_summary">Show lockdown option</string>
+    <string name="power_menu_emergency_title">Emergency</string>
+    <string name="power_menu_emergency_summary">Show emergency option</string>
+    <string name="power_menu_users_title">Users</string>
+    <string name="power_menu_users_summary">Show user switcher</string>
+
+    <!-- QS tiles -->
+    <string name="qs_tiles_title">Quick settings tiles</string>
+    <string name="qs_tiles_summary">Manage quick settings tiles</string>
 
     <!-- Refresh rate -->
     <string name="refresh_rate_title">Refresh rate</string>
-    <string name="refresh_rate_summary_vrr_off">%d Hz</string>
-    <string name="refresh_rate_summary_vrr_on">%d Hz (Adaptive)</string>
-    <string name="refresh_rate_vrr_title">Adaptive refresh rate</string>
-    <string name="refresh_rate_vrr_summary">Automatically lower the refresh rate when the display is idle, to save power. May cause flickering or color shift on certain displays</string>
-    <string name="refresh_rate_footer">A higher refresh rate makes the display smoother, but increases power consumption</string>
-    <string name="keywords_refresh_rate">refresh, rate, smooth, peak, 60hz, 90hz, 120hz, 144hz, 165hz</string>
+    <string name="refresh_rate_summary">Display refresh rate settings</string>
+    <string name="refresh_rate_auto_title">Auto refresh rate</string>
+    <string name="refresh_rate_auto_summary">Automatically adjust refresh rate</string>
+    <string name="refresh_rate_force_60_title">Force 60Hz</string>
+    <string name="refresh_rate_force_60_summary">Force 60Hz refresh rate</string>
+    <string name="refresh_rate_force_90_title">Force 90Hz</string>
+    <string name="refresh_rate_force_90_summary">Force 90Hz refresh rate</string>
+    <string name="refresh_rate_force_120_title">Force 120Hz</string>
+    <string name="refresh_rate_force_120_summary">Force 120Hz refresh rate</string>
 
-    <!-- Battery saver refresh rate -->
-    <string name="battery_saver_refresh_rate_title">Reduce refresh rate</string>
-    <string name="battery_saver_refresh_rate_summary">Use 60 Hz screen refresh rate to save power when Battery Saver is on</string>
+    <!-- Screen off animations -->
+    <string name="screen_off_animation_title">Screen off animation</string>
+    <string name="screen_off_animation_summary">Animation when turning off screen</string>
+    <string name="screen_off_animation_crt">CRT</string>
+    <string name="screen_off_animation_scale">Scale</string>
+    <string name="screen_off_animation_fade">Fade</string>
+    <string name="screen_off_animation_none">None</string>
 
-    <!-- Battery Saver -->
-    <string name="adaptive_battery_entry_purpose">Allows users to enable or disable Adaptive Battery, which optimizes app battery usage based on phone usage patterns to extend battery life.</string>
-    <string name="adaptive_battery_management_enabled_purpose">Whether Adaptive Battery is enabled to optimize battery usage based on app usage patterns.</string>
-    <string name="adaptive_battery_switch_title">Use Adaptive Battery</string>
-    <string name="basic_battery_saver_title">Standard Battery Saver</string>
-    <string name="basic_battery_saver_summary">Limits visual effects and background activity. Turns on Dark theme, if not already on.</string>
-    <string name="basic_battery_saver_purpose">Enables Standard Battery Saver mode which limits visual effects and background activity</string>
-    <string name="battery_saver_reminder_category">Reminders</string>
-    <string name="battery_saver_reminder_switch_title">Battery Saver reminders</string>
-    <string name="battery_saver_reminder_switch_summary">Get reminders when battery is low</string>
-    <string name="battery_saver_schedule_category">Schedule</string>
-    <string name="battery_saver_schedule_switch_title">Turn on based on battery level</string>
-    <string name="battery_saver_schedule_switch_summary">Battery Saver turns on when battery falls to a level you set</string>
-    <string name="battery_saver_schedule_purpose">Allows users to configure Battery Saver schedules, including automatic activation based on battery percentage and automatic deactivation when charged, as well as managing low-battery notification reminders.</string>
-    <string name="battery_schedule_title">Schedule and reminders</string>
-    <string name="battery_schedule_summary">Manage when Battery Saver turns on</string>
-    <string name="extreme_battery_saver_title">Extreme Battery Saver</string>
-    <string name="extreme_battery_saver_summary">Includes all changes listed above. Also pauses non-essential apps and their notifications.</string>
-    <string name="extreme_battery_saver_purpose">Enables Extreme Battery Saver mode which pauses non-essential apps and notifications</string>
-    <string name="low_power_mode_reminder_enabled_purpose">Whether to receive notification reminders when the battery is low</string>
+    <!-- Screen record -->
+    <string name="screen_record_title">Screen record</string>
+    <string name="screen_record_summary">Record screen activity</string>
+    <string name="screen_record_audio_title">Record audio</string>
+    <string name="screen_record_audio_summary">Include audio in screen recording</string>
+    <string name="screen_record_show_taps_title">Show taps</string>
+    <string name="screen_record_show_taps_summary">Show tap indicators in recording</string>
 
-    <string name="adaptive_battery_category_purpose" translatable="false">adaptive_battery_category</string>
-    <string name="adaptive_battery_illustration_purpose" translatable="false">adaptive_battery_illustration</string>
-    <string name="adaptive_battery_top_intro_purpose" translatable="false">adaptive_battery_top_intro</string>
-    <string name="battery_saver_group_purpose" translatable="false">battery_saver_group</string>
-    <string name="battery_saver_reminder_entry_purpose" translatable="false">battery_saver_reminder_entry</string>
-    <string name="battery_saver_schedule_category_purpose" translatable="false">battery_saver_schedule_category</string>
+    <!-- Screenshot -->
+    <string name="screenshot_title">Screenshot</string>
+    <string name="screenshot_summary">Take screenshots</string>
+    <string name="screenshot_type_title">Screenshot type</string>
+    <string name="screenshot_type_summary">Select screenshot type</string>
+    <string name="screenshot_edit_title">Edit after capture</string>
+    <string name="screenshot_edit_summary">Open editor after taking screenshot</string>
+    <string name="screenshot_share_title">Share after capture</string>
+    <string name="screenshot_share_summary">Share screenshot after taking</string>
+    <string name="screenshot_delete_title">Delete after share</string>
+    <string name="screenshot_delete_summary">Delete screenshot after sharing</string>
+    <string name="screenshot_sound_title">Screenshot sound</string>
+    <string name="screenshot_sound_summary">Play sound when taking screenshot</string>
+    <string name="screenshot_delay_title">Screenshot delay</string>
+    <string name="screenshot_delay_summary">Delay before taking screenshot</string>
 
-    <!-- Preference and settings suggestion title text for screen off UDFPS [CHAR LIMIT=60]-->
-    <string name="ambient_display_screen_off_udfps_title">Always on Fingerprint</string>
-    <!-- Summary text for screen off UDFPS [CHAR LIMIT=NONE]-->
-    <string name="ambient_display_screen_off_udfps_summary">Allows unlocking with the screen off.\nEnabling may cause accidental wake-ups.</string>
+    <!-- Status bar -->
+    <string name="status_bar_title">Status bar</string>
+    <string name="status_bar_summary">Status bar customization</string>
+    <string name="status_bar_clock_title">Clock</string>
+    <string name="status_bar_clock_summary">Clock display settings</string>
+    <string name="status_bar_clock_show_title">Show clock</string>
+    <string name="status_bar_clock_show_summary">Show clock in status bar</string>
+    <string name="status_bar_clock_position_title">Position</string>
+    <string name="status_bar_clock_position_summary">Clock position in status bar</string>
+    <string name="status_bar_clock_style_title">Style</string>
+    <string name="status_bar_clock_style_summary">Clock style</string>
+    <string name="status_bar_battery_title">Battery</string>
+    <string name="status_bar_battery_summary">Battery display settings</string>
+    <string name="status_bar_battery_show_title">Show battery</string>
+    <string name="status_bar_battery_show_summary">Show battery percentage in status bar</string>
+    <string name="status_bar_battery_style_title">Style</string>
+    <string name="status_bar_battery_style_summary">Battery icon style</string>
+    <string name="status_bar_network_traffic_title">Network traffic</string>
+    <string name="status_bar_network_traffic_summary">Show network speed in status bar</string>
+    <string name="status_bar_network_traffic_show_title">Show network traffic</string>
+    <string name="status_bar_network_traffic_show_summary">Show upload/download speed in status bar</string>
+    <string name="status_bar_network_traffic_units_title">Units</string>
+    <string name="status_bar_network_traffic_units_summary">Network traffic units</string>
+    <string name="status_bar_network_traffic_auto_hide_title">Auto hide</string>
+    <string name="status_bar_network_traffic_auto_hide_summary">Auto hide when no traffic</string>
+    <string name="status_bar_signal_title">Signal</string>
+    <string name="status_bar_signal_summary">Signal display settings</string>
+    <string name="status_bar_signal_show_title">Show signal</string>
+    <string name="status_bar_signal_show_summary">Show signal strength in status bar</string>
 
-    <!-- Hotspot -->
-    <string name="wifi_hotspot_hidden_ssid_title">Hidden network</string>
-    <string name="wifi_hotspot_hidden_ssid_summary">Your mobile hotspot\'s name won\'t appear in the list of available WLAN networks.</string>
-    <string name="wifi_hotspot_client_manager_title">Connected devices</string>
-    <string name="wifi_hotspot_client_manager_summary">List and manage devices connected to the hotspot</string>
-    <string name="wifi_hotspot_client_manager_list_only_summary">List devices connected to the hotspot</string>
-    <string name="wifi_hotspot_client_limit_title">Limit of connected devices</string>
-    <string name="wifi_hotspot_blocked_clients_list_title">Blocked Devices</string>
-    <string name="wifi_hotspot_connected_clients_list_title">Connected Devices</string>
-    <string name="wifi_hotspot_block_client_dialog_title">Block device</string>
-    <string name="wifi_hotspot_block_client_dialog_text">This action will disconnect \"<xliff:g id="device_name">%1$s</xliff:g>\" from this device and add it to blocklist</string>
-    <string name="wifi_hotspot_unblock_client_dialog_title">Unblock device</string>
-    <string name="wifi_hotspot_unblock_client_dialog_text">The device \"<xliff:g id="device_name">%1$s</xliff:g>\" will be able to connect to this hotspot</string>
-    <string name="wifi_hotspot_client_manager_footer_text">No clients are currently available. Connected and blocked devices will be listed here when available.</string>
+    <!-- System animations -->
+    <string name="system_animations_title">System animations</string>
+    <string name="system_animations_summary">Adjust system animation speeds</string>
+    <string name="system_animations_window_title">Window animation</string>
+    <string name="system_animations_window_summary">Window animation speed</string>
+    <string name="system_animations_transition_title">Transition animation</string>
+    <string name="system_animations_transition_summary">Transition animation speed</string>
+    <string name="system_animations_animator_title">Animator duration</string>
+    <string name="system_animations_animator_summary">Animator duration speed</string>
 
-    <!-- Status bar icons -->
-    <string name="status_bar_icon_rotate_title">Auto-rotate screen</string>
-    <string name="status_bar_icon_headset_title">Headset</string>
-    <string name="status_bar_icon_managed_profile_title">Work profile</string>
-    <string name="status_bar_icon_cast_title">Cast</string>
-    <string name="status_bar_icon_hotspot_title">Hotspot</string>
-    <string name="status_bar_icon_bluetooth_title">Bluetooth</string>
-    <string name="status_bar_icon_zen_title">Do Not Disturb</string>
-    <string name="status_bar_icon_wifi_title">Wi-Fi</string>
-    <string name="status_bar_icon_ethernet_title">Ethernet</string>
-    <string name="status_bar_icon_mobile_title">Mobile data</string>
-    <string name="status_bar_icon_airplane_title">Airplane mode</string>
-    <string name="status_bar_icon_vpn_title">VPN</string>
-    <string name="status_bar_icon_alarm_clock_title">Alarm</string>
+    <!-- Three finger screenshot -->
+    <string name="three_finger_screenshot_title">Three finger screenshot</string>
+    <string name="three_finger_screenshot_summary">Take screenshot with three finger swipe</string>
+    <string name="three_finger_screenshot_enable">Enable three finger screenshot</string>
+    <string name="three_finger_screenshot_enable_summary">Swipe down with three fingers to take screenshot</string>
 
-    <!-- Notch: Full screen apps -->
-    <string name="display_cutout_force_fullscreen_title">Full screen apps</string>
-    <string name="display_cutout_force_fullscreen_summary">Force apps to ignore notch space</string>
-    <string name="app_list_search">Search</string>
-    <string name="app_list_search_apps">Search apps</string>
-    <string name="app_list_loading">Loading apps\u2026</string>
+    <!-- USB -->
+    <string name="usb_title">USB configuration</string>
+    <string name="usb_summary">Default USB configuration</string>
 
-    <!-- Screenshot shutter -->
-    <string name="screenshot_shutter_sound_title">Screenshot sound</string>
+    <!-- Vibration -->
+    <string name="vibration_title">Vibration</string>
+    <string name="vibration_summary">Vibration intensity settings</string>
+    <string name="vibration_intensity_title">Intensity</string>
+    <string name="vibration_intensity_summary">Adjust vibration intensity</string>
 
-     <!-- Global Actions -->
-    <string name="global_actions_advanced_reboot_title">Enable advanced restart</string>
-    <string name="global_actions_advanced_reboot_summary">Show options for recovery and bootloader in power menu</string>
+    <!-- Volume panel -->
+    <string name="volume_panel_title">Volume panel</string>
+    <string name="volume_panel_summary">Volume panel customization</string>
+    <string name="volume_panel_style_title">Style</string>
+    <string name="volume_panel_style_summary">Volume panel style</string>
+    <string name="volume_panel_location_title">Location</string>
+    <string name="volume_panel_location_summary">Volume panel location</string>
+    <string name="volume_panel_timeout_title">Timeout</string>
+    <string name="volume_panel_timeout_summary">Volume panel timeout</string>
+    <string name="volume_panel_media_title">Media volume</string>
+    <string name="volume_panel_media_summary">Show media volume slider</string>
+    <string name="volume_panel_call_title">Call volume</string>
+    <string name="volume_panel_call_summary">Show call volume slider</string>
+    <string name="volume_panel_ring_title">Ring volume</string>
+    <string name="volume_panel_ring_summary">Show ring volume slider</string>
+    <string name="volume_panel_alarm_title">Alarm volume</string>
+    <string name="volume_panel_alarm_summary">Show alarm volume slider</string>
+    <string name="volume_panel_system_title">System volume</string>
+    <string name="volume_panel_system_summary">Show system volume slider</string>
 
-    <!-- Three-fingers-swipe to screenshot -->
-    <string name="three_finger_gesture">Swipe to screenshot</string>
-    <string name="three_finger_gesture_summary">Swipe down with three fingers to take a screenshot</string>
+    <!-- Weather -->
+    <string name="weather_title">Weather</string>
+    <string name="weather_summary">Weather on lockscreen</string>
+    <string name="weather_enable_title">Enable weather</string>
+    <string name="weather_enable_summary">Show weather on lockscreen</string>
+    <string name="weather_provider_title">Provider</string>
+    <string name="weather_provider_summary">Weather data provider</string>
+    <string name="weather_update_interval_title">Update interval</string>
+    <string name="weather_update_interval_summary">Weather update interval</string>
 
-    <!-- Locale Picker -->
-    <string name="clear_search_query_description">Clear query</string>
-    <string name="language_picker_page">Language picker page</string>
-    <string name="search_region">Search regions</string>
-    <string name="search_region_page">Search region page</string>
-
-    <!-- Expressive QR -->
-    <string name="wifi_qr_code_animation_control">pause the animation</string>
-
-    <!-- System Updates -->
-    <string name="play_application_detail_indication_summary">Check for updates</string>
-    <string name="play_application_update_entry_title">App updates</string>
-    <string name="software_update_banner_checking">Checking for updates…</string>
-    <string name="software_update_banner_up_to_date">Your device is up to date</string>
-    <string name="software_update_banner_update_available">Updates available</string>
-    <string name="software_update_can_be_updated_header">Make your Pixel even better</string>
-    <string name="software_update_entry_title">Software updates</string>
-    <string name="software_update_pending_update_summary">Pending update</string>
-    <string name="software_update_settings_v2_purpose">Provides a centralized dashboard for users to monitor and initiate updates across the operating system, Google Play system components, and installed applications to ensure device security and performance.</string>
-    <string name="software_update_up_to_date_header">Your Pixel is up to date</string>
+    <!-- Software update -->
+    <string name="software_update_up_to_date">Up to date</string>
+    <string name="software_update_up_to_date_summary">Your device is up to date</string>
+    <string name="software_update_up_to_specific_date">Updated to %1$s</string>
     <string name="software_update_up_to_specific_date_summary">Updated to %1$s</string>
     <string name="system_update_entry_title">System update</string>
 
@@ -468,37 +393,343 @@
     <string name="ts_keybox_imported">Keybox imported</string>
     <string name="ts_wipe_playstore_message">Play Store caches integrity verdicts. Clear its data now so the new keybox takes effect? This signs you out and clears its local cache and download queue.</string>
     <string name="ts_keybox_deleted">Keybox deleted</string>
-    <string name="ts_targets">Target apps</string>
     <string name="spoof_target_count"><xliff:g id="count" example="8">%1$d</xliff:g> apps</string>
-    <string name="ts_import_targets">Import target list</string>
-    <string name="ts_targets_imported">Target list imported</string>
-    <string name="ts_patch">Security patch override</string>
-    <string name="ts_patch_summary_unset">Not set. Attestation uses the device patch</string>
-    <string name="ts_patch_stale"><xliff:g id="date" example="2024-01-01">%1$s</xliff:g> (older than a year)</string>
-    <string name="ts_patch_custom">Per-package patch</string>
-    <string name="ts_patch_invalid">Use YYYY-MM-DD, a YYYY-MM-05 template, or per-package blocks</string>
-    <string name="ts_failed">Failed: <xliff:g id="error" example="timeout">%1$s</xliff:g></string>
-    <string name="ts_choose_mode">Target mode</string>
-    <string name="ts_mode_off">Not targeted</string>
-    <string name="ts_mode_auto">Auto</string>
-    <string name="ts_mode_leaf">Leaf hack</string>
-    <string name="ts_mode_cert">Certificate generation</string>
-    <string name="ts_mode_skip">Skip</string>
-    <string name="pp_enable">Spoof Pixel props</string>
-    <string name="pp_model">Spoof as</string>
-    <string name="pp_targets">Target apps</string>
     <string name="spoof_show_system">Show system apps</string>
     <string name="spoof_filter">Filter</string>
     <string name="spoof_no_apps">No matching apps</string>
 
-    <!-- Charging optimization (Pixel layout) -->
-    <string name="charging_optimization_mode_adaptive_title">Adaptive Charging</string>
-    <string name="charging_optimization_mode_adaptive_summary">Finishes charging to 100% right before your next alarm</string>
-    <string name="charging_optimization_mode_limit_title">Limit to <xliff:g id="percent">%1$d</xliff:g>%%</string>
-    <string name="charging_optimization_mode_limit_summary">Your device will only charge to <xliff:g id="percent">%1$d</xliff:g>%% battery</string>
-    <string name="charging_optimization_footer_off">To help extend battery lifespan, turn on charging optimization</string>
-    <string name="charging_optimization_footer_manual">Your saved charging schedule is active. Selecting another option will replace it.</string>
-    <string name="charging_optimization_footer_adaptive">To extend battery lifespan, Adaptive Charging holds the charge and finishes charging before your next alarm. If no alarm is set, your device charges normally.</string>
-    <string name="charging_optimization_footer_limit">This helps extend battery lifespan. Charging stops at the limit while the device stays plugged in.</string>
-    <string name="charging_optimization_illustration_description">Charging optimization animation</string>
+    <!-- UDFPS -->
+    <string name="udfps_title">Screen-off FOD</string>
+    <string name="udfps_summary">Fingerprint on display when screen is off</string>
+    <string name="udfps_enable">Enable screen-off FOD</string>
+    <string name="udfps_enable_summary">Unlock with fingerprint when screen is off</string>
+
+    <!-- Wake gestures -->
+    <string name="wake_gestures_title">Wake gestures</string>
+    <string name="wake_gestures_summary">Gestures to wake the screen</string>
+    <string name="wake_gestures_lift_title">Lift to wake</string>
+    <string name="wake_gestures_lift_summary">Wake screen when lifting device</string>
+    <string name="wake_gestures_double_tap_title">Double tap to wake</string>
+    <string name="wake_gestures_double_tap_summary">Wake screen by double tapping</string>
+
+    <!-- Themes -->
+    <string name="theme_title">Theme</string>
+    <string name="theme_summary">System theme settings</string>
+    <string name="theme_dark_title">Dark theme</string>
+    <string name="theme_dark_summary">Enable dark theme</string>
+    <string name="theme_black_title">Black theme</string>
+    <string name="theme_black_summary">Enable black theme</string>
+    <string name="theme_accent_title">Accent color</string>
+    <string name="theme_accent_summary">Choose accent color</string>
+    <string name="theme_font_title">Font</string>
+    <string name="theme_font_summary">System font</string>
+    <string name="theme_shape_title">Shape</string>
+    <string name="theme_shape_summary">Icon shape</string>
+    <string name="theme_icon_pack_title">Icon pack</string>
+    <string name="theme_icon_pack_summary">Custom icon pack</string>
+
+    <!-- Lockscreen charging -->
+    <string name="lockscreen_charging_title">Charging info</string>
+    <string name="lockscreen_charging_summary">Show charging info on lockscreen</string>
+    <string name="lockscreen_charging_current_title">Show current</string>
+    <string name="lockscreen_charging_current_summary">Show charging current on lockscreen</string>
+    <string name="lockscreen_charging_speed_title">Show speed</string>
+    <string name="lockscreen_charging_speed_summary">Show charging speed on lockscreen</string>
+
+    <!-- Bluetooth -->
+    <string name="bluetooth_title">Bluetooth</string>
+    <string name="bluetooth_summary">Bluetooth settings</string>
+    <string name="bluetooth_battery_title">Device battery</string>
+    <string name="bluetooth_battery_summary">Show battery level of connected Bluetooth devices</string>
+
+    <!-- WiFi -->
+    <string name="wifi_title">Wi-Fi</string>
+    <string name="wifi_summary">Wi-Fi settings</string>
+    <string name="wifi_mac_randomization_title">MAC randomization</string>
+    <string name="wifi_mac_randomization_summary">Randomize MAC address</string>
+
+    <!-- Mobile data -->
+    <string name="mobile_data_title">Mobile data</string>
+    <string name="mobile_data_summary">Mobile data settings</string>
+    <string name="mobile_data_4g_title">4G/LTE</string>
+    <string name="mobile_data_4g_summary">Prefer 4G/LTE</string>
+    <string name="mobile_data_5g_title">5G</string>
+    <string name="mobile_data_5g_summary">Enable 5G</string>
+
+    <!-- Hotspot -->
+    <string name="hotspot_title">Hotspot</string>
+    <string name="hotspot_summary">Hotspot settings</string>
+    <string name="hotspot_timeout_title">Timeout</string>
+    <string name="hotspot_timeout_summary">Hotspot timeout</string>
+    <string name="hotspot_band_title">Band</string>
+    <string name="hotspot_band_summary">Hotspot band</string>
+    <string name="hotspot_6ghz_title">6GHz</string>
+    <string name="hotspot_6ghz_summary">Enable 6GHz band</string>
+
+    <!-- VPN -->
+    <string name="vpn_title">VPN</string>
+    <string name="vpn_summary">VPN settings</string>
+    <string name="vpn_always_on_title">Always-on VPN</string>
+    <string name="vpn_always_on_summary">Keep VPN always connected</string>
+    <string name="vpn_block_without_title">Block connections without VPN</string>
+    <string name="vpn_block_without_summary">Block all connections when VPN is disconnected</string>
+
+    <!-- Privacy -->
+    <string name="privacy_title">Privacy</string>
+    <string name="privacy_summary">Privacy settings</string>
+    <string name="privacy_camera_title">Camera privacy</string>
+    <string name="privacy_camera_summary">Show camera privacy indicator</string>
+    <string name="privacy_mic_title">Microphone privacy</string>
+    <string name="privacy_mic_summary">Show microphone privacy indicator</string>
+    <string name="privacy_location_title">Location privacy</string>
+    <string name="privacy_location_summary">Show location privacy indicator</string>
+
+    <!-- Security -->
+    <string name="security_title">Security</string>
+    <string name="security_summary">Security settings</string>
+    <string name="security_lockscreen_title">Lockscreen security</string>
+    <string name="security_lockscreen_summary">Lockscreen security settings</string>
+    <string name="security_fingerprint_title">Fingerprint security</string>
+    <string name="security_fingerprint_summary">Fingerprint security settings</string>
+    <string name="security_face_title">Face security</string>
+    <string name="security_face_summary">Face security settings</string>
+    <string name="security_trust_agents_title">Trust agents</string>
+    <string name="security_trust_agents_summary">Manage trust agents</string>
+    <string name="security_device_admin_title">Device admin</string>
+    <string name="security_device_admin_summary">Device admin apps</string>
+    <string name="security_encryption_title">Encryption</string>
+    <string name="security_encryption_summary">Encryption status</string>
+    <string name="security_find_my_device_title">Find my device</string>
+    <string name="security_find_my_device_summary">Find my device settings</string>
+
+    <!-- Developer options -->
+    <string name="developer_options_title">Developer options</string>
+    <string name="developer_options_summary">Developer settings</string>
+    <string name="developer_options_enable">Enable developer options</string>
+    <string name="developer_options_enable_summary">Show developer options in settings</string>
+
+    <!-- Performance -->
+    <string name="performance_title">Performance</string>
+    <string name="performance_summary">Performance settings</string>
+    <string name="performance_profile_title">Performance profile</string>
+    <string name="performance_profile_summary">Select performance profile</string>
+    <string name="performance_balanced_title">Balanced</string>
+    <string name="performance_balanced_summary">Balanced performance and battery</string>
+    <string name="performance_high_title">High performance</string>
+    <string name="performance_high_summary">Maximum performance</string>
+    <string name="performance_power_save_title">Power saving</string>
+    <string name="performance_power_save_summary">Maximum battery life</string>
+
+    <!-- Sound -->
+    <string name="sound_title">Sound</string>
+    <string name="sound_summary">Sound settings</string>
+    <string name="sound_volume_title">Volume</string>
+    <string name="sound_volume_summary">Volume levels</string>
+    <string name="sound_ringtone_title">Ringtone</string>
+    <string name="sound_ringtone_summary">Default ringtone</string>
+    <string name="sound_notification_title">Notification sound</string>
+    <string name="sound_notification_summary">Default notification sound</string>
+    <string name="sound_alarm_title">Alarm sound</string>
+    <string name="sound_alarm_summary">Default alarm sound</string>
+    <string name="sound_media_title">Media volume</string>
+    <string name="sound_media_summary">Media volume</string>
+    <string name="sound_call_title">Call volume</string>
+    <string name="sound_call_summary">Call volume</string>
+    <string name="sound_system_title">System volume</string>
+    <string name="sound_system_summary">System volume</string>
+    <string name="sound_vibrate_title">Vibrate</string>
+    <string name="sound_vibrate_summary">Vibrate for calls and notifications</string>
+    <string name="sound_silent_title">Silent mode</string>
+    <string name="sound_silent_summary">Enable silent mode</string>
+    <string name="sound_dnd_title">Do not disturb</string>
+    <string name="sound_dnd_summary">Do not disturb settings</string>
+
+    <!-- Display -->
+    <string name="display_title">Display</string>
+    <string name="display_summary">Display settings</string>
+    <string name="display_brightness_title">Brightness</string>
+    <string name="display_brightness_summary">Screen brightness</string>
+    <string name="display_auto_brightness_title">Auto brightness</string>
+    <string name="display_auto_brightness_summary">Automatically adjust brightness</string>
+    <string name="display_night_light_title">Night light</string>
+    <string name="display_night_light_summary">Reduce blue light at night</string>
+    <string name="display_wallpaper_title">Wallpaper</string>
+    <string name="display_wallpaper_summary">Set wallpaper</string>
+    <string name="display_font_title">Font size</string>
+    <string name="display_font_summary">Font size</string>
+    <string name="display_size_title">Display size</string>
+    <string name="display_size_summary">Display size</string>
+
+    <!-- Storage -->
+    <string name="storage_title">Storage</string>
+    <string name="storage_summary">Storage settings</string>
+    <string name="storage_used_title">Used space</string>
+    <string name="storage_used_summary">Used storage space</string>
+    <string name="storage_available_title">Available space</string>
+    <string name="storage_available_summary">Available storage space</string>
+    <string name="storage_cache_title">Cached data</string>
+    <string name="storage_cache_summary">Clear cached data</string>
+
+    <!-- Memory -->
+    <string name="memory_title">Memory</string>
+    <string name="memory_summary">Memory usage</string>
+    <string name="memory_avg_title">Average memory usage</string>
+    <string name="memory_avg_summary">Average memory usage</string>
+    <string name="memory_total_title">Total memory</string>
+    <string name="memory_total_summary">Total memory</string>
+    <string name="memory_available_title">Available memory</string>
+    <string name="memory_available_summary">Available memory</string>
+
+    <!-- Apps -->
+    <string name="apps_title">Apps</string>
+    <string name="apps_summary">App management</string>
+    <string name="apps_all_title">All apps</string>
+    <string name="apps_all_summary">Show all apps</string>
+    <string name="apps_disabled_title">Disabled apps</string>
+    <string name="apps_disabled_summary">Show disabled apps</string>
+    <string name="apps_running_title">Running apps</string>
+    <string name="apps_running_summary">Show running apps</string>
+    <string name="apps_default_title">Default apps</string>
+    <string name="apps_default_summary">Default app settings</string>
+    <string name="apps_special_title">Special access</string>
+    <string name="apps_special_summary">Special app access</string>
+
+    <!-- Notifications -->
+    <string name="notifications_title">Notifications</string>
+    <string name="notifications_summary">Notification settings</string>
+    <string name="notifications_bubbles_title">Bubbles</string>
+    <string name="notifications_bubbles_summary">Conversation bubbles</string>
+    <string name="notifications_history_title">Notification history</string>
+    <string name="notifications_history_summary">View notification history</string>
+    <string name="notifications_snooze_title">Snooze</string>
+    <string name="notifications_snooze_summary">Snooze notifications</string>
+    <string name="notifications_badge_title">Badge</string>
+    <string name="notifications_badge_summary">Notification badge</string>
+
+    <!-- Permissions -->
+    <string name="permissions_title">Permissions</string>
+    <string name="permissions_summary">Permission manager</string>
+    <string name="permissions_camera_title">Camera</string>
+    <string name="permissions_camera_summary">Camera permission</string>
+    <string name="permissions_location_title">Location</string>
+    <string name="permissions_location_summary">Location permission</string>
+    <string name="permissions_microphone_title">Microphone</string>
+    <string name="permissions_microphone_summary">Microphone permission</string>
+    <string name="permissions_contacts_title">Contacts</string>
+    <string name="permissions_contacts_summary">Contacts permission</string>
+    <string name="permissions_sms_title">SMS</string>
+    <string name="permissions_sms_summary">SMS permission</string>
+    <string name="permissions_phone_title">Phone</string>
+    <string name="permissions_phone_summary">Phone permission</string>
+    <string name="permissions_calendar_title">Calendar</string>
+    <string name="permissions_calendar_summary">Calendar permission</string>
+    <string name="permissions_storage_title">Storage</string>
+    <string name="permissions_storage_summary">Storage permission</string>
+
+    <!-- Accounts -->
+    <string name="accounts_title">Accounts</string>
+    <string name="accounts_summary">Manage accounts</string>
+    <string name="accounts_add_title">Add account</string>
+    <string name="accounts_add_summary">Add new account</string>
+    <string name="accounts_sync_title">Sync</string>
+    <string name="accounts_sync_summary">Account sync settings</string>
+    <string name="accounts_auto_sync_title">Auto sync</string>
+    <string name="accounts_auto_sync_summary">Automatically sync accounts</string>
+
+    <!-- Backup -->
+    <string name="backup_title">Backup</string>
+    <string name="backup_summary">Backup settings</string>
+    <string name="backup_google_title">Google backup</string>
+    <string name="backup_google_summary">Back up to Google Drive</string>
+    <string name="backup_local_title">Local backup</string>
+    <string name="backup_local_summary">Back up locally</string>
+
+    <!-- Reset -->
+    <string name="reset_title">Reset options</string>
+    <string name="reset_summary">Reset device settings</string>
+    <string name="reset_network_title">Reset network settings</string>
+    <string name="reset_network_summary">Reset Wi-Fi, mobile data, and Bluetooth</string>
+    <string name="reset_app_title">Reset app preferences</string>
+    <string name="reset_app_summary">Reset app preferences to defaults</string>
+    <string name="reset_erase_title">Erase all data</string>
+    <string name="reset_erase_summary">Factory reset device</string>
+
+    <!-- Languages -->
+    <string name="languages_title">Languages</string>
+    <string name="languages_summary">Language settings</string>
+    <string name="languages_add_title">Add language</string>
+    <string name="languages_add_summary">Add a new language</string>
+    <string name="languages_system_title">System language</string>
+    <string name="languages_system_summary">System display language</string>
+    <string name="languages_keyboard_title">Keyboard languages</string>
+    <string name="languages_keyboard_summary">Keyboard input languages</string>
+
+    <!-- Date & Time -->
+    <string name="datetime_title">Date &amp; time</string>
+    <string name="datetime_summary">Date and time settings</string>
+    <string name="datetime_auto_title">Auto date &amp; time</string>
+    <string name="datetime_auto_summary">Automatic date and time</string>
+    <string name="datetime_auto_zone_title">Auto time zone</string>
+    <string name="datetime_auto_zone_summary">Automatic time zone</string>
+    <string name="datetime_format_title">Time format</string>
+    <string name="datetime_format_summary">12/24 hour format</string>
+    <string name="datetime_date_format_title">Date format</string>
+    <string name="datetime_date_format_summary">Date format</string>
+    <string name="datetime_zone_title">Time zone</string>
+    <string name="datetime_zone_summary">Time zone</string>
+
+    <!-- Accessibility -->
+    <string name="accessibility_title">Accessibility</string>
+    <string name="accessibility_summary">Accessibility settings</string>
+    <string name="accessibility_talkback_title">TalkBack</string>
+    <string name="accessibility_talkback_summary">Screen reader</string>
+    <string name="accessibility_magnification_title">Magnification</string>
+    <string name="accessibility_magnification_summary">Screen magnification</string>
+    <string name="accessibility_color_title">Color correction</string>
+    <string name="accessibility_color_summary">Color correction</string>
+    <string name="accessibility_text_title">Text size</string>
+    <string name="accessibility_text_summary">Large text</string>
+    <string name="accessibility_display_title">Display</string>
+    <string name="accessibility_display_summary">Display accessibility</string>
+    <string name="accessibility_audio_title">Audio</string>
+    <string name="accessibility_audio_summary">Audio accessibility</string>
+    <string name="accessibility_interaction_title">Interaction</string>
+    <string name="accessibility_interaction_summary">Interaction controls</string>
+
+    <!-- System -->
+    <string name="system_title">System</string>
+    <string name="system_summary">System settings</string>
+    <string name="system_gestures_title">Gestures</string>
+    <string name="system_gestures_summary">System gestures</string>
+    <string name="system_languages_title">Languages</string>
+    <string name="system_languages_summary">Language settings</string>
+    <string name="system_datetime_title">Date &amp; time</string>
+    <string name="system_datetime_summary">Date and time settings</string>
+    <string name="system_backup_title">Backup</string>
+    <string name="system_backup_summary">Backup settings</string>
+    <string name="system_reset_title">Reset</string>
+    <string name="system_reset_summary">Reset options</string>
+    <string name="system_about_title">About phone</string>
+    <string name="system_about_summary">Device information</string>
+
+    <!-- Custom -->
+    <string name="custom_title">Custom</string>
+    <string name="custom_summary">Custom settings</string>
+    <string name="custom_about_title">About</string>
+    <string name="custom_about_summary">About this ROM</string>
+    <string name="custom_version_title">Version</string>
+    <string name="custom_version_summary">ROM version</string>
+    <string name="custom_maintainer_title">Maintainer</string>
+    <string name="custom_maintainer_summary">Device maintainer</string>
+    <string name="custom_changelog_title">Changelog</string>
+    <string name="custom_changelog_summary">View changelog</string>
+    <string name="custom_donate_title">Donate</string>
+    <string name="custom_donate_summary">Support development</string>
+    <string name="custom_github_title">GitHub</string>
+    <string name="custom_github_summary">View source code</string>
+    <string name="custom_telegram_title">Telegram</string>
+    <string name="custom_telegram_summary">Join community</string>
+    <string name="custom_xda_title">XDA</string>
+    <string name="custom_xda_summary">XDA thread</string>
+
 </resources>
