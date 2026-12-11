@@ -21,6 +21,32 @@
     android:title="@string/firmware_version"
     settings:keywords="@string/keywords_android_version">
 
+    <!-- AyakaUI device overview header -->
+    <Preference
+        android:key="ayaka_device_info_header"
+        android:title="@string/ayaka_device_info_header"
+        android:selectable="false"
+        settings:searchable="false"
+        settings:controller="com.android.settings.deviceinfo.firmwareversion.AyakaDeviceInfoPreference" />
+
+    <!-- AyakaUI version -->
+    <Preference
+        android:key="ayaka_version"
+        android:title="@string/ayaka_version"
+        android:summary="@string/summary_placeholder"
+	settings:enableCopying="true"
+        settings:searchable="false"
+	settings:controller="com.android.settings.deviceinfo.firmwareversion.AyakaVersionPreference" />
+
+    <!-- AyakaUI Maintainer -->
+    <Preference
+        android:key="ayaka_maintainer"
+        android:title="@string/ayaka_maintainer"
+        android:summary="@string/ayaka_summary"
+	settings:enableCopying="true"
+        settings:searchable="false"
+	settings:controller="com.android.settings.deviceinfo.firmwareversion.AyakaMaintainerPreference" />
+
     <!-- Android version -->
     <Preference
         android:key="os_firmware_version"
