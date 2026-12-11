@@ -16,6 +16,14 @@
 -->
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
 
+    <!-- Ayaka device overview -->
+    <string name="ayaka_device_info_header">Device overview</string>
+    <string name="ayaka_device_label">DEVICE</string>
+    <string name="ayaka_processor_label">PROCESSOR</string>
+    <string name="ayaka_battery_label">BATTERY</string>
+    <string name="ayaka_screen_label">SCREEN</string>
+    <string name="ayaka_device_wallpaper_description">Current device wallpaper preview</string>
+
     <!-- Ayaka -->
     <string name="ayaka_version">AyakaUI version</string>
     <string name="build_date">Build date</string>
