@@ -22,6 +22,9 @@
     <string name="ayaka_processor_label">PROCESSOR</string>
     <string name="ayaka_battery_label">BATTERY</string>
     <string name="ayaka_screen_label">SCREEN</string>
+    <string name="ayaka_refresh_rate_label">REFRESH RATE</string>
+    <string name="ayaka_ram_label">RAM</string>
+    <string name="ayaka_storage_label">STORAGE</string>
     <string name="ayaka_device_wallpaper_description">Current device wallpaper preview</string>
 
     <!-- Ayaka -->
