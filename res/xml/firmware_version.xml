@@ -29,6 +29,15 @@
         settings:searchable="false"
         settings:controller="com.android.settings.deviceinfo.firmwareversion.AyakaDeviceInfoPreference" />
 
+    <!-- Android version -->
+    <Preference
+        android:key="os_firmware_version"
+        android:title="@string/firmware_version"
+        android:summary="@string/summary_placeholder"
+        settings:enableCopying="true"
+        settings:searchable="false"
+        settings:controller="com.android.settings.deviceinfo.firmwareversion.FirmwareVersionDetailPreferenceController"/>
+
     <!-- AyakaUI version -->
     <Preference
         android:key="ayaka_version"
@@ -46,15 +55,6 @@
 	settings:enableCopying="true"
         settings:searchable="false"
 	settings:controller="com.android.settings.deviceinfo.firmwareversion.AyakaMaintainerPreference" />
-
-    <!-- Android version --> 
-    <Preference
-        android:key="os_firmware_version"
-        android:title="@string/firmware_version"
-        android:summary="@string/summary_placeholder"
-        settings:enableCopying="true"
-        settings:searchable="false"
-        settings:controller="com.android.settings.deviceinfo.firmwareversion.FirmwareVersionDetailPreferenceController"/>
 
     <!-- Security patch -->
     <Preference
