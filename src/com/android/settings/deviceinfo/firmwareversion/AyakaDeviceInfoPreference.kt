@@ -51,11 +51,17 @@ private class DeviceInfoHeaderPreference(context: Context) : Preference(context)
         val processor = holder.findViewById(R.id.ayaka_device_processor) as TextView
         val battery = holder.findViewById(R.id.ayaka_device_battery) as TextView
         val screen = holder.findViewById(R.id.ayaka_device_screen) as TextView
+        val refreshRate = holder.findViewById(R.id.ayaka_device_refresh_rate) as TextView
+        val ram = holder.findViewById(R.id.ayaka_device_ram) as TextView
+        val storage = holder.findViewById(R.id.ayaka_device_storage) as TextView
 
         deviceName.text = property("ro.ayaka.device.name", Build.MODEL)
         processor.text = property("ro.ayaka.device.processor", context.getString(R.string.unknown))
         battery.text = property("ro.ayaka.device.battery", context.getString(R.string.unknown))
         screen.text = property("ro.ayaka.device.screen", context.getString(R.string.unknown))
+        refreshRate.text = property("ro.ayaka.device.refresh_rate", context.getString(R.string.unknown))
+        ram.text = property("ro.ayaka.device.ram", context.getString(R.string.unknown))
+        storage.text = property("ro.ayaka.device.storage", context.getString(R.string.unknown))
 
         // Display the wallpaper currently supplied by WallpaperManager. On a clean install
         // this is the ROM's default wallpaper; user wallpaper changes are reflected as well.
