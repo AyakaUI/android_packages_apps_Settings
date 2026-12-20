@@ -40,7 +40,7 @@ private class DeviceInfoHeaderPreference(context: Context) : Preference(context)
         layoutResource = R.layout.ayaka_firmware_version_hero
         isSelectable = false
         isPersistent = false
-        order = 0
+        order = -100
     }
 
     override fun onBindViewHolder(holder: PreferenceViewHolder) {
