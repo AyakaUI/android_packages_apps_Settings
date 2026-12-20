@@ -50,6 +50,14 @@ private class DeviceInfoHeaderPreference(context: Context) : Preference(context)
         // row transparent so the content sits directly on the page background.
         holder.itemView.setBackgroundColor(android.graphics.Color.TRANSPARENT)
 
+        // SettingsPreferenceGroupAdapter reaplica preference_background
+        // (materialColorSurfaceContainer / system_surface_container_light) em
+        // holder.itemView depois de preference.onBindViewHolder() retornar,
+        // sobrescrevendo o fundo transparente definido acima. Adiamos a remoção
+        // para uma mensagem posterior do UI thread, de modo que o fundo seja
+        // retirado somente desta Preference, sem afetar os demais cards.
+        holder.itemView.post { holder.itemView.setBackground(null) }
+
         val deviceImage = holder.findViewById(R.id.ayaka_device_wallpaper) as ImageView
         val deviceName = holder.findViewById(R.id.ayaka_device_name) as TextView
         val processor = holder.findViewById(R.id.ayaka_device_processor) as TextView
