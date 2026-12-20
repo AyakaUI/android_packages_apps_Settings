@@ -66,7 +66,6 @@ private class DeviceInfoHeaderPreference(context: Context) : Preference(context)
         val processor = holder.findViewById(R.id.ayaka_device_processor) as TextView
         val battery = holder.findViewById(R.id.ayaka_device_battery) as TextView
         val screen = holder.findViewById(R.id.ayaka_device_screen) as TextView
-        val ram = holder.findViewById(R.id.ayaka_device_ram) as TextView
         val storage = holder.findViewById(R.id.ayaka_device_storage) as TextView
         val storageFree = holder.findViewById(R.id.ayaka_device_storage_free) as TextView
         val storageTrack = holder.findViewById(R.id.ayaka_storage_track) as View
@@ -76,7 +75,6 @@ private class DeviceInfoHeaderPreference(context: Context) : Preference(context)
         processor.text = property("ro.ayaka.device.processor", context.getString(R.string.unknown))
         battery.text = property("ro.ayaka.device.battery", context.getString(R.string.unknown))
         screen.text = property("ro.ayaka.device.screen", context.getString(R.string.unknown))
-        ram.text = property("ro.ayaka.device.ram", context.getString(R.string.unknown))
         updateStorageInfo(context, storage, storageFree, storageTrack, storageFill)
 
         // Display the wallpaper currently supplied by WallpaperManager. On a clean install
