@@ -71,13 +71,13 @@ open class FirmwareVersionScreen : PreferenceScreenMixin, PreferenceSummaryProvi
     override fun getPreferenceHierarchy(context: Context, coroutineScope: CoroutineScope) =
         preferenceHierarchy(context) {
             +AyakaDeviceInfoPreference()
-            +FirmwareVersionDetailPreference()
             +AyakaVersionPreference()
             +AyakaMaintainerPreference()
             +SecurityPatchLevelPreference()
             +MainlineModuleVersionPreference()
             +BasebandVersionPreference()
             +KernelVersionPreference()
+            +FirmwareVersionDetailPreference()
             +AyakaBuildDatePreference()
             +SimpleBuildNumberPreference()
         }
