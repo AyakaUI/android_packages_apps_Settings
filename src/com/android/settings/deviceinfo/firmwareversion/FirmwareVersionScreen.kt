@@ -73,7 +73,7 @@ open class FirmwareVersionScreen : PreferenceScreenMixin, PreferenceSummaryProvi
             +AyakaDeviceInfoPreference()
             +FirmwareVersionDetailPreference()
             +AyakaVersionPreference()
-	    +AyakaMaintainerPreference()
+            +AyakaMaintainerPreference()
             +SecurityPatchLevelPreference()
             +MainlineModuleVersionPreference()
             +BasebandVersionPreference()

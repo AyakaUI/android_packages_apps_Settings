@@ -46,6 +46,10 @@ private class DeviceInfoHeaderPreference(context: Context) : Preference(context)
     override fun onBindViewHolder(holder: PreferenceViewHolder) {
         super.onBindViewHolder(holder)
 
+        // This is a standalone device overview, not a Preference card. Keep the
+        // row transparent so the content sits directly on the page background.
+        holder.itemView.setBackgroundColor(android.graphics.Color.TRANSPARENT)
+
         val deviceImage = holder.findViewById(R.id.ayaka_device_wallpaper) as ImageView
         val deviceName = holder.findViewById(R.id.ayaka_device_name) as TextView
         val processor = holder.findViewById(R.id.ayaka_device_processor) as TextView
