@@ -10,130 +10,129 @@
     android:paddingBottom="28dp"
     android:background="@android:color/transparent">
 
-    <ImageView
-        android:id="@+id/ayaka_device_wallpaper"
-        android:layout_width="116dp"
-        android:layout_height="232dp"
-        android:scaleType="centerCrop"
-        android:background="@drawable/ayaka_device_wallpaper_frame"
-        android:clipToOutline="true" />
+    <!-- Device preview -->
+    <FrameLayout
+        android:layout_width="132dp"
+        android:layout_height="304dp"
+        android:background="@drawable/ayaka_device_info_card"
+        android:clipToOutline="true"
+        android:padding="12dp">
+        <ImageView
+            android:id="@+id/ayaka_device_wallpaper"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="centerCrop"
+            android:background="@drawable/ayaka_device_wallpaper_frame"
+            android:clipToOutline="true"
+            android:contentDescription="@string/ayaka_device_wallpaper_description" />
+    </FrameLayout>
 
     <LinearLayout
         android:layout_width="0dp"
         android:layout_height="wrap_content"
         android:layout_weight="1"
-        android:layout_marginStart="22dp"
+        android:layout_marginStart="16dp"
         android:orientation="vertical">
 
-        <TextView
+        <!-- Full-width device card -->
+        <LinearLayout
             android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:text="@string/ayaka_device_label"
-            android:textColor="?android:attr/colorAccent"
-            android:textStyle="bold"
-            android:textSize="13sp" />
-        <TextView
-            android:id="@+id/ayaka_device_name"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="3dp"
-            android:textColor="?android:attr/textColorPrimary"
-            android:textSize="16sp" />
+            android:layout_height="76dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingStart="14dp"
+            android:paddingEnd="12dp"
+            android:background="@drawable/ayaka_device_info_card">
+            <ImageView
+                android:layout_width="42dp"
+                android:layout_height="42dp"
+                android:padding="10dp"
+                android:src="@drawable/ic_ayaka_device"
+                android:tint="?android:attr/colorAccent"
+                android:background="@drawable/ayaka_device_info_icon_bg" />
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginStart="12dp"
+                android:orientation="vertical">
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/ayaka_device_label"
+                    android:textColor="?android:attr/colorAccent"
+                    android:textSize="12sp"
+                    android:textStyle="bold" />
+                <TextView
+                    android:id="@+id/ayaka_device_name"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="3dp"
+                    android:textColor="?android:attr/textColorPrimary"
+                    android:textSize="16sp"
+                    android:maxLines="2" />
+            </LinearLayout>
+        </LinearLayout>
 
-        <TextView
+        <!-- Processor / battery -->
+        <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="20dp"
-            android:text="@string/ayaka_processor_label"
-            android:textColor="?android:attr/colorAccent"
-            android:textStyle="bold"
-            android:textSize="13sp" />
-        <TextView
-            android:id="@+id/ayaka_device_processor"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="3dp"
-            android:textColor="?android:attr/textColorSecondary"
-            android:textSize="14sp" />
+            android:layout_marginTop="10dp"
+            android:orientation="horizontal">
+            <include
+                android:id="@+id/ayaka_processor_card"
+                layout="@layout/ayaka_device_info_tile_processor"
+                android:layout_width="0dp"
+                android:layout_height="112dp"
+                android:layout_weight="1" />
+            <include
+                android:id="@+id/ayaka_battery_card"
+                layout="@layout/ayaka_device_info_tile_battery"
+                android:layout_width="0dp"
+                android:layout_height="112dp"
+                android:layout_marginStart="8dp"
+                android:layout_weight="1" />
+        </LinearLayout>
 
-        <TextView
+        <!-- Screen / storage -->
+        <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="20dp"
-            android:text="@string/ayaka_battery_label"
-            android:textColor="?android:attr/colorAccent"
-            android:textStyle="bold"
-            android:textSize="13sp" />
-        <TextView
-            android:id="@+id/ayaka_device_battery"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="3dp"
-            android:textColor="?android:attr/textColorSecondary"
-            android:textSize="14sp" />
+            android:layout_marginTop="8dp"
+            android:orientation="horizontal">
+            <include
+                android:id="@+id/ayaka_screen_card"
+                layout="@layout/ayaka_device_info_tile_screen"
+                android:layout_width="0dp"
+                android:layout_height="136dp"
+                android:layout_weight="1" />
+            <include
+                android:id="@+id/ayaka_storage_card"
+                layout="@layout/ayaka_device_info_tile_storage"
+                android:layout_width="0dp"
+                android:layout_height="136dp"
+                android:layout_marginStart="8dp"
+                android:layout_weight="1" />
+        </LinearLayout>
 
-        <TextView
+        <!-- RAM, intentionally single tile like the reference -->
+        <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="20dp"
-            android:text="@string/ayaka_screen_label"
-            android:textColor="?android:attr/colorAccent"
-            android:textStyle="bold"
-            android:textSize="13sp" />
-        <TextView
-            android:id="@+id/ayaka_device_screen"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="3dp"
-            android:textColor="?android:attr/textColorSecondary"
-            android:textSize="14sp" />
-
-        <TextView
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="20dp"
-            android:text="@string/ayaka_refresh_rate_label"
-            android:textColor="?android:attr/colorAccent"
-            android:textStyle="bold"
-            android:textSize="13sp" />
-        <TextView
-            android:id="@+id/ayaka_device_refresh_rate"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="3dp"
-            android:textColor="?android:attr/textColorSecondary"
-            android:textSize="14sp" />
-
-        <TextView
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="20dp"
-            android:text="@string/ayaka_ram_label"
-            android:textColor="?android:attr/colorAccent"
-            android:textStyle="bold"
-            android:textSize="13sp" />
-        <TextView
-            android:id="@+id/ayaka_device_ram"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="3dp"
-            android:textColor="?android:attr/textColorSecondary"
-            android:textSize="14sp" />
-
-        <TextView
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="20dp"
-            android:text="@string/ayaka_storage_label"
-            android:textColor="?android:attr/colorAccent"
-            android:textStyle="bold"
-            android:textSize="13sp" />
-        <TextView
-            android:id="@+id/ayaka_device_storage"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="3dp"
-            android:textColor="?android:attr/textColorSecondary"
-            android:textSize="14sp" />
+            android:layout_marginTop="8dp"
+            android:orientation="horizontal">
+            <include
+                android:id="@+id/ayaka_ram_card"
+                layout="@layout/ayaka_device_info_tile_ram"
+                android:layout_width="0dp"
+                android:layout_height="96dp"
+                android:layout_weight="1" />
+            <View
+                android:layout_width="0dp"
+                android:layout_height="1dp"
+                android:layout_weight="1"
+                android:layout_marginStart="8dp" />
+        </LinearLayout>
     </LinearLayout>
 </LinearLayout>

@@ -8,7 +8,10 @@ package com.android.settings.deviceinfo.firmwareversion
 import android.app.WallpaperManager
 import android.content.Context
 import android.os.Build
+import android.os.Environment
+import android.os.StatFs
 import android.os.SystemProperties
+import android.text.format.Formatter
 import android.view.View
 import android.widget.ImageView
 import android.widget.TextView
@@ -63,17 +66,18 @@ private class DeviceInfoHeaderPreference(context: Context) : Preference(context)
         val processor = holder.findViewById(R.id.ayaka_device_processor) as TextView
         val battery = holder.findViewById(R.id.ayaka_device_battery) as TextView
         val screen = holder.findViewById(R.id.ayaka_device_screen) as TextView
-        val refreshRate = holder.findViewById(R.id.ayaka_device_refresh_rate) as TextView
         val ram = holder.findViewById(R.id.ayaka_device_ram) as TextView
         val storage = holder.findViewById(R.id.ayaka_device_storage) as TextView
+        val storageFree = holder.findViewById(R.id.ayaka_device_storage_free) as TextView
+        val storageTrack = holder.findViewById(R.id.ayaka_storage_track) as View
+        val storageFill = holder.findViewById(R.id.ayaka_storage_fill) as View
 
         deviceName.text = property("ro.ayaka.device.name", Build.MODEL)
         processor.text = property("ro.ayaka.device.processor", context.getString(R.string.unknown))
         battery.text = property("ro.ayaka.device.battery", context.getString(R.string.unknown))
         screen.text = property("ro.ayaka.device.screen", context.getString(R.string.unknown))
-        refreshRate.text = property("ro.ayaka.device.refresh_rate", context.getString(R.string.unknown))
         ram.text = property("ro.ayaka.device.ram", context.getString(R.string.unknown))
-        storage.text = property("ro.ayaka.device.storage", context.getString(R.string.unknown))
+        updateStorageInfo(context, storage, storageFree, storageTrack, storageFill)
 
         // Display the wallpaper currently supplied by WallpaperManager. On a clean install
         // this is the ROM's default wallpaper; user wallpaper changes are reflected as well.
@@ -84,6 +88,47 @@ private class DeviceInfoHeaderPreference(context: Context) : Preference(context)
         }
         deviceImage.clipToOutline = true
         deviceImage.contentDescription = context.getString(R.string.ayaka_device_wallpaper_description)
+    }
+
+
+    private fun updateStorageInfo(
+        context: Context,
+        totalView: TextView,
+        freeView: TextView,
+        track: View,
+        fill: View
+    ) {
+        try {
+            // /data reflects the user-accessible internal storage partition.
+            val stat = StatFs(Environment.getDataDirectory().absolutePath)
+            val totalBytes = stat.totalBytes.coerceAtLeast(0L)
+            val freeBytes = stat.availableBytes.coerceIn(0L, totalBytes)
+            val usedBytes = (totalBytes - freeBytes).coerceAtLeast(0L)
+
+            totalView.text = Formatter.formatFileSize(context, totalBytes)
+            freeView.text = context.getString(
+                R.string.ayaka_storage_free,
+                Formatter.formatFileSize(context, freeBytes)
+            )
+
+            val ratio = if (totalBytes > 0L) usedBytes.toFloat() / totalBytes.toFloat() else 0f
+            track.post {
+                val trackWidth = track.width
+                if (trackWidth > 0) {
+                    val params = fill.layoutParams
+                    params.width = (trackWidth * ratio.coerceIn(0f, 1f)).toInt()
+                    fill.layoutParams = params
+                }
+            }
+        } catch (_: IllegalArgumentException) {
+            totalView.text = context.getString(R.string.unknown)
+            freeView.text = ""
+            fill.layoutParams = fill.layoutParams.apply { width = 0 }
+        } catch (_: SecurityException) {
+            totalView.text = context.getString(R.string.unknown)
+            freeView.text = ""
+            fill.layoutParams = fill.layoutParams.apply { width = 0 }
+        }
     }
 
     private fun property(key: String, fallback: String): String =
