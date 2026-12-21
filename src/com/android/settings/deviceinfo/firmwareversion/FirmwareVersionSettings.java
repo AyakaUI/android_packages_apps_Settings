@@ -21,6 +21,7 @@ import android.content.Context;
 
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
+import androidx.preference.Preference;
 
 import com.android.settings.R;
 import com.android.settings.dashboard.DashboardFragment;
@@ -38,6 +39,31 @@ public class FirmwareVersionSettings extends DashboardFragment {
     @Override
     protected int getPreferenceScreenResId() {
         return R.xml.firmware_version;
+    }
+
+    @Override
+    public void onCreate(android.os.Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        // Use the AyakaUI rounded-card treatment only on this screen. The
+        // custom row keeps the standard title/summary IDs so Preference
+        // binding, copying and click handling continue to work normally.
+        String[] detailKeys = {
+                "ayaka_version",
+                "os_firmware_version",
+                "ayaka_maintainer",
+                "security_key",
+                "module_version",
+                "base_band",
+                "kernel_version",
+                "os_build_date",
+                "os_build_number"
+        };
+        for (String key : detailKeys) {
+            Preference preference = findPreference(key);
+            if (preference != null) {
+                preference.setLayoutResource(R.layout.ayaka_firmware_detail_preference);
+            }
+        }
     }
 
     @Override
