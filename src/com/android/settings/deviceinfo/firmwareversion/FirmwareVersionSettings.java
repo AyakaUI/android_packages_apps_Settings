@@ -18,10 +18,12 @@ package com.android.settings.deviceinfo.firmwareversion;
 
 import android.app.settings.SettingsEnums;
 import android.content.Context;
+import android.view.View;
 
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 import androidx.preference.Preference;
+import androidx.recyclerview.widget.RecyclerView;
 
 import com.android.settings.R;
 import com.android.settings.dashboard.DashboardFragment;
@@ -63,6 +65,40 @@ public class FirmwareVersionSettings extends DashboardFragment {
             if (preference != null) {
                 preference.setLayoutResource(R.layout.ayaka_firmware_detail_preference);
             }
+        }
+    }
+
+    @Override
+    public void onViewCreated(@NonNull android.view.View view,
+            @Nullable android.os.Bundle savedInstanceState) {
+        super.onViewCreated(view, savedInstanceState);
+
+        // The Settings preference adapter applies its default rectangular
+        // preference background after binding, overriding the rounded card
+        // background declared by ayaka_firmware_detail_preference.xml. Restore
+        // the custom drawable after each row is attached. The first row is the
+        // transparent device overview; all following rows are firmware cards.
+        RecyclerView list = getListView();
+        RecyclerView.OnChildAttachStateChangeListener cardBackgrounds =
+                new RecyclerView.OnChildAttachStateChangeListener() {
+                    @Override
+                    public void onChildViewAttachedToWindow(@NonNull View child) {
+                        child.post(() -> {
+                            int position = list.getChildAdapterPosition(child);
+                            if (position == 0) {
+                                child.setBackground(null);
+                            } else if (position > 0) {
+                                child.setBackgroundResource(R.drawable.ayaka_firmware_detail_card);
+                            }
+                        });
+                    }
+
+                    @Override
+                    public void onChildViewDetachedFromWindow(@NonNull View child) { }
+                };
+        list.addOnChildAttachStateChangeListener(cardBackgrounds);
+        for (int i = 0; i < list.getChildCount(); i++) {
+            cardBackgrounds.onChildViewAttachedToWindow(list.getChildAt(i));
         }
     }
 
